@@ -1,0 +1,49 @@
+{
+  "name": "year-select-datepicker",
+  "version": "1.0.0",
+  "description": "A React DatePicker component inspired by shadcn/ui with an added year selector dropdown.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "react",
+    "datepicker",
+    "calendar",
+    "year-selector",
+    "shadcn",
+    "ui"
+  ],
+  "author": "Ryan Jennings",
+  "license": "MIT",
+  "peerDependencies": {
+    "@radix-ui/react-popover": "^1.0.0",
+    "@radix-ui/react-select": "^1.0.0",
+    "@radix-ui/react-dropdown-menu": "^2.1.12",
+    "date-fns": "^2.0.0",
+    "lucide-react": "^0.258.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "dependencies": {
+    "classnames": "^2.3.2",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.3.1",
+    "react-day-picker": "^8.10.1",
+    "class-variance-authority": "^0.7.1"
+  },
+  "devDependencies": {
+    "@types/classnames": "^2.3.1",
+    "@types/react": "^18.0.28",
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.23",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^3.3.2",
+    "typescript": "^5.1.3"
+  }
+}
